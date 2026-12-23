@@ -12,8 +12,8 @@
 		<itemref idref="html"/>
 	</spine>
     <guide>
-        <reference type="cover" href="index.html" title="Cover"/>
-		<reference type="toc" href="CLR via CSharp.html#bookmark15" title="Table of Contents"/>
+        <reference type="cover" href="Cover.jpg" title="Cover"/>
+		<reference type="toc" href="CLR via CSharp.html#TOC" title="Table of Contents"/>
 		<reference type="text" href="CLR via CSharp.html#bookmark706" title="Start"/>
     </guide>
 </package>
